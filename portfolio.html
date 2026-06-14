@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.portfolio">الأعمال — فكرة</title>
+  <meta name="description" content="أعمال فكرة المختارة — مشاريع في العراق وبغداد" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="translations.js"></script>
+  <link rel="icon" type="image/png" href="img/PNG-GREEN-(2).png">
+  <link rel="shortcut icon" href="img/PNG-GREEN-(2).png">
+  <link rel="apple-touch-icon" href="img/PNG-GREEN-(2).png">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo-wrap">
+        <img src="img/PNG-GREEN-(2).png" alt="فكرة" />
+      </div>
+      <span class="loader-text">FEKRA</span>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <div class="noise"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav.services">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">الأعمال</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">تواصل</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lt-ar lt-active">AR</span>
+          <span class="lt-sep">|</span>
+          <span class="lt-en">EN</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="القائمة" data-i18n-aria="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="pf-hero-section">
+    <div class="hero-bg-wrap">
+      <div class="hero-glow glow-1"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="pf-hero-char" aria-hidden="true">
+      <div class="pf-hero-char-glow"></div>
+      <img
+        src="img/car-pro.png"
+        alt=""
+        class="pf-hero-char-img"
+        loading="eager"
+        draggable="false"
+      />
+    </div>
+
+    <div class="container pf-hero-container hero-content-wrap">
+      <span class="page-hero-label reveal" data-i18n="pf.label">الأعمال</span>
+      <h1 class="page-hero-title reveal reveal-delay-1" data-i18n="pf.hero_title">
+        أعمال مختارة
+      </h1>
+      <p class="page-hero-text reveal reveal-delay-2" data-i18n-html="pf.hero_text">
+        شغلنا يتكلم عنا.<br/>
+        وإذا لكيت نفسك تفهمه… فأنت جمهورنا.
+      </p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO GRID -->
+  <section class="section portfolio-works-section">
+    <div class="container">
+      <div class="portfolio-folder-grid">
+
+        <!-- 1 — منصة عقاري -->
+        <article
+          class="folder-card reveal reveal-delay-1"
+          aria-label="منصة عقاري"
+          data-project="aqari"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/1.png" alt="منصة عقاري" loading="lazy"/>
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p1">منصة عقاري</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 — مركز الرحمن -->
+        <article
+          class="folder-card reveal reveal-delay-2"
+          aria-label="مركز الرحمن للتدريب والتطوير المهني"
+          data-project="alrahman"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/alrahman.png" alt="مركز الرحمن للتدريب والتطوير المهني" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p2">مركز الرحمن للتدريب والتطوير المهني</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 — مجموعة الوطنية القابضة -->
+        <article
+          class="folder-card reveal reveal-delay-3"
+          aria-label="مجموعة الوطنية القابضة"
+          data-project="wataniya"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/3.png" alt="مجموعة الوطنية القابضة" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p3">مجموعة الوطنية القابضة</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 — الشركة الوطنية لتكنولوجيا المعلومات -->
+        <article
+          class="folder-card reveal reveal-delay-1"
+          aria-label="الشركة الوطنية لتكنولوجيا المعلومات"
+          data-project="nit"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/4.png" alt="الشركة الوطنية لتكنولوجيا المعلومات" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p4">الشركة الوطنية لتكنولوجيا المعلومات</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 — معهد المعرفة الأهلي -->
+        <article
+          class="folder-card reveal reveal-delay-2"
+          aria-label="معهد المعرفة الأهلي للدراسات العليا"
+          data-project="maarifa"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/6.png" alt="معهد المعرفة الأهلي للدراسات العليا" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p5">معهد المعرفة الأهلي للدراسات العليا</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 — جامعة الشعب -->
+        <article
+          class="folder-card reveal reveal-delay-3"
+          aria-label="جامعة الشعب"
+          data-project="shaab"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/8.png" alt="جامعة الشعب" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p6">جامعة الشعب</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 — صندوق الرحمن -->
+        <article
+          class="folder-card reveal reveal-delay-1"
+          aria-label="صندوق الرحمن"
+          data-project="sandooq"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/9.png" alt="صندوق الرحمن" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p7">صندوق الرحمن</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 — شركة التعاون للإنشائية -->
+        <article
+          class="folder-card reveal reveal-delay-2"
+          aria-label="شركة التعاون للإنشائية"
+          data-project="taawon"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/10.png" alt="شركة التعاون للإنشائية" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p8">شركة التعاون للإنشائية</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9 — شركة الأويس للصناعات الغذائية -->
+        <article
+          class="folder-card reveal reveal-delay-3"
+          aria-label="شركة الأويس للصناعات الغذائية"
+          data-project="janoob"
+          role="button"
+          tabindex="0"
+        >
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/11.png" alt="شركة الأويس للصناعات الغذائية" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="pf.project">المشروع</span>
+                  <h3 class="folder-title" data-i18n="pf.p9">شركة الأويس للصناعات الغذائية</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div
+    class="pf-modal-overlay"
+    id="pfModalOverlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="pfModalTitle"
+  >
+    <div class="pf-modal" id="pfModal">
+      <button class="pf-modal-close" id="pfModalClose" aria-label="إغلاق" data-i18n-aria="pf.modal_close">✕</button>
+      <span class="pf-modal-eyebrow" data-i18n="pf.modal_eye">المشروع</span>
+      <h2 class="pf-modal-title" id="pfModalTitle"></h2>
+      <p class="pf-modal-desc" id="pfModalDesc"></p>
+      <div class="pf-modal-divider"></div>
+      <span class="pf-modal-section-title" data-i18n="pf.modal_del">ما تم تسليمه</span>
+      <ul class="pf-modal-deliverables" id="pfModalDeliverables"></ul>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="section final-cta">
+    <div class="container">
+      <div class="final-cta-line"></div>
+      <h2 class="final-cta-title reveal" data-i18n-html="pf.cta_title">
+        شغلك يستحق هذا المستوى؟<br/>
+        <span class="gradient-text">دعنا نثبت ذلك.</span>
+      </h2>
+      <p class="final-cta-sub reveal reveal-delay-1" data-i18n="pf.cta_sub">ابدأ مشروعك معنا اليوم</p>
+      <div class="reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="pf.cta_btn">ابدأ مشروعك</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+          </a>
+          <p data-i18n="footer.tagline">وكالة إبداعية رقمية متخصصة في بناء التجارب الرقمية المتميزة.</p>
+          <p class="footer-address">
+            <span data-i18n="footer.address">بغداد — القادسية — مجاور مستشفى اليرموك</span><br/>
+            <a href="mailto:info@thefekra.com" class="footer-contact-link">info@thefekra.com</a><br/>
+            <a href="tel:+9647837006070" class="footer-contact-link">+964-783-700-6070</a>
+          </p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav_h">التنقل</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="services.html" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">الأعمال</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">تواصل</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.svc_h">الخدمات</h4>
+          <ul>
+            <li><a href="services.html" data-i18n="footer.svc_1">هوية بصرية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_2">محتوى إبداعي</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_3">تجربة رقمية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_4">إنتاج فيديو</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_5">استراتيجية علامة</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">© 2025 فكرة. جميع الحقوق محفوظة.</p>
+        <p>Baghdad — Iraq</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script>
+    (function () {
+      /* ── Project data ── */
+      var projects = {
+        aqari: {
+          title: 'منصة عقاري',
+          desc: 'تجربة رقمية وهوية اتصالية لمنصة عقارية تهدف إلى جعل رحلة العقار أوضح وأكثر ثقة.',
+          deliverables: [
+            'بناء اتجاه بصري واضح للمنصة',
+            'تصميم مواد تعريفية وتسويقية',
+            'صياغة رسائل محتوى موجهة للجمهور',
+            'تطوير أسلوب عرض رقمي متماسك',
+            'تعزيز الثقة البصرية حول الخدمة'
+          ]
+        },
+        alrahman: {
+          title: 'مركز الرحمن للتدريب والتطوير المهني',
+          desc: 'مشروع تدريبي يحتاج حضور بصري واضح ورسائل مباشرة تعكس الثقة والتطوير.',
+          deliverables: [
+            'تصميم هوية تواصلية للمركز',
+            'إعداد مواد تعريفية للدورات',
+            'صناعة محتوى بصري للسوشيال ميديا',
+            'تنظيم الرسائل التسويقية',
+            'إبراز الطابع المهني للمركز'
+          ]
+        },
+        wataniya: {
+          title: 'مجموعة الوطنية القابضة',
+          desc: 'عمل مؤسسي يعكس حجم المجموعة وتنوع قطاعاتها بأسلوب رصين وواضح.',
+          deliverables: [
+            'بناء لغة بصرية مؤسسية',
+            'تصميم مواد تعريفية للشركة',
+            'ترتيب المحتوى المؤسسي',
+            'إبراز قطاعات المجموعة',
+            'إنتاج عرض بصري متماسك'
+          ]
+        },
+        nit: {
+          title: 'الشركة الوطنية لتكنولوجيا المعلومات',
+          desc: 'حضور رقمي وتقني يعرض خدمات الشركة بطريقة واضحة وحديثة.',
+          deliverables: [
+            'تصميم واجهات رقمية',
+            'تنظيم المحتوى التقني',
+            'بناء أسلوب بصري حديث',
+            'إبراز الخدمات بطريقة مبسطة'
+          ]
+        },
+        maarifa: {
+          title: 'معهد المعرفة الأهلي للدراسات العليا',
+          desc: 'مشروع أكاديمي يحتاج لغة رسمية واضحة وتصميم يعكس الثقة والتنظيم.',
+          deliverables: [
+            'تصميم مواد قبول وتعريف',
+            'ترتيب المحتوى الأكاديمي',
+            'إبراز شروط ومعلومات التقديم',
+            'بناء شكل بصري رسمي وواضح'
+          ]
+        },
+        shaab: {
+          title: 'جامعة الشعب',
+          desc: 'محتوى بصري وتعريفي يدعم حضور الجامعة ويقدم رسائلها للجمهور بشكل مباشر.',
+          deliverables: [
+            'تصميم حملات قبول',
+            'إعداد منشورات تعريفية',
+            'صياغة رسائل إعلانية',
+            'تنظيم الهوية البصرية للمحتوى',
+            'إبراز البيئة الأكاديمية'
+          ]
+        },
+        sandooq: {
+          title: 'صندوق الرحمن',
+          desc: 'مشروع اجتماعي يحتاج خطاب بصري إنساني واضح يعكس الثقة والأثر.',
+          deliverables: [
+            'بناء أسلوب بصري إنساني',
+            'تصميم مواد تعريفية',
+            'صياغة رسائل تواصل',
+            'إعداد محتوى للسوشيال ميديا',
+            'إبراز أثر المشروع'
+          ]
+        },
+        taawon: {
+          title: 'شركة التعاون للإنشائية',
+          desc: 'مشروع إنشائي وتجاري يحتاج عرض بصري قوي يعكس الجودة وتنوع المنتجات.',
+          deliverables: [
+            'تصميم محتوى تسويقي',
+            'إبراز الأقسام والمنتجات',
+            'صناعة منشورات عروض',
+            'بناء أسلوب بصري موحد',
+            'تحسين طريقة عرض الخدمات'
+          ]
+        },
+        janoob: {
+          title: 'شركة الأويس للصناعات الغذائية',
+          desc: 'تُعد شركة الأويس من الشركات الرائدة في دعم الاقتصاد الوطني العراقي، عبر استثماراتها المتنوعة والتزامها بالشفافية، مع تركيزها على تطوير قطاع الأمن الغذائي وتوفير منتجات وخدمات عالية الجودة.',
+          deliverables: [
+            'تصميم مواد تواصل مصرفية',
+            'تنظيم الرسائل التسويقية',
+            'إبراز الثقة والوضوح'
+          ]
+        }
+      };
+
+      /* ── DOM refs ── */
+      var overlay        = document.getElementById('pfModalOverlay');
+      var modal          = document.getElementById('pfModal');
+      var closeBtn       = document.getElementById('pfModalClose');
+      var titleEl        = document.getElementById('pfModalTitle');
+      var descEl         = document.getElementById('pfModalDesc');
+      var deliverablesEl = document.getElementById('pfModalDeliverables');
+
+      /* ── Open modal ── */
+      function openModal(key) {
+        var lang = document.documentElement.getAttribute('lang');
+        var data = (lang === 'en' && window.PF_PROJECTS_EN && window.PF_PROJECTS_EN[key])
+          ? window.PF_PROJECTS_EN[key] : projects[key];
+        if (!data) return;
+
+        titleEl.textContent = data.title;
+        descEl.textContent  = data.desc;
+
+        deliverablesEl.innerHTML = '';
+        data.deliverables.forEach(function (item) {
+          var li = document.createElement('li');
+          li.textContent = item;
+          deliverablesEl.appendChild(li);
+        });
+
+        overlay.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+
+        /* Focus close button after transition */
+        setTimeout(function () { closeBtn.focus(); }, 420);
+      }
+
+      /* ── Close modal ── */
+      function closeModal() {
+        overlay.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      /* ── Card click/keyboard ── */
+      document.querySelectorAll('.folder-card[data-project]').forEach(function (card) {
+        card.addEventListener('click', function () {
+          openModal(this.dataset.project);
+        });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openModal(this.dataset.project);
+          }
+        });
+      });
+
+      /* ── Close interactions ── */
+      closeBtn.addEventListener('click', closeModal);
+
+      overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) closeModal();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && overlay.classList.contains('is-open')) closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>

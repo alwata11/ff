@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.services">خدماتنا — فكرة</title>
+  <meta name="description" content="خدمات فكرة الإبداعية الرقمية — هوية بصرية، تصميم مواقع، محتوى، إنتاج، استراتيجية" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="translations.js"></script>
+  <link rel="icon" type="image/png" href="img/PNG-GREEN-(2).png">
+  <link rel="shortcut icon" href="img/PNG-GREEN-(2).png">
+  <link rel="apple-touch-icon" href="img/PNG-GREEN-(2).png">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo-wrap">
+        <img src="img/PNG-GREEN-(2).png" alt="فكرة" />
+      </div>
+      <span class="loader-text">FEKRA</span>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <div class="noise"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav.services">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">الأعمال</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">تواصل</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lt-ar lt-active">AR</span>
+          <span class="lt-sep">|</span>
+          <span class="lt-en">EN</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="القائمة" data-i18n-aria="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="svc-hero">
+    <div class="hero-bg-wrap">
+      <div class="hero-glow glow-1"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="svc-char-fg" aria-hidden="true"></div>
+    <img
+      src="img/car-ser.png"
+      class="hero-character"
+      alt=""
+      loading="eager"
+      draggable="false"
+      aria-hidden="true"
+    />
+
+    <div class="container svc-hero-container hero-content-wrap">
+      <span class="page-hero-label reveal" data-i18n="svc.label">خدماتنا</span>
+      <h1 class="page-hero-title reveal reveal-delay-1" data-i18n-html="svc.hero_title">
+        نقدم خدمات…<br/>
+        <span class="gradient-text">بس مو بطريقة تقليدية.</span>
+      </h1>
+      <p class="page-hero-text reveal reveal-delay-2" data-i18n="svc.hero_text">
+        كل شي مبني على فهم عميق لمشروعك.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION — CINEMATIC SHOWCASE -->
+  <section class="svc-showcase">
+    <div class="container">
+
+      <!-- ── Service 1: Brand Identity ── -->
+      <div class="svc-block">
+        <div class="svc-block-inner">
+
+          <div class="svc-block-content reveal">
+            <span class="svc-ghost-num">01</span>
+            <div class="svc-index">
+              <span class="svc-index-num">01 / 05</span>
+              <span class="svc-index-line"></span>
+            </div>
+            <h2 class="svc-block-title" data-i18n-html="svc.s1_title">
+              هوية مو بس شكل <br/>
+              <em>هوية تنفهم بدون شرح.</em>
+            </h2>
+            <p class="svc-block-text" data-i18n="svc.s1_text">
+              نبني علامات تجارية تُقرأ بنظرة واحدة. من الشعار إلى نظام الألوان إلى صوت العلامة — كل شي متناسق ومصمم ليبقى.
+            </p>
+            <div class="svc-tags">
+              <span class="svc-tag" data-i18n="svc.s1_tag1">هوية بصرية</span>
+              <span class="svc-tag" data-i18n="svc.s1_tag2">شعار</span>
+              <span class="svc-tag" data-i18n="svc.s1_tag3">نظام ألوان</span>
+              <span class="svc-tag" data-i18n="svc.s1_tag4">دليل العلامة</span>
+            </div>
+          </div>
+
+          <div class="svc-block-visual reveal reveal-delay-1">
+            <div class="svc-visual-panel">
+              <div class="svc-art svc-art-identity">
+                <div class="rings-wrap">
+                  <div class="id-ring"></div>
+                  <div class="id-ring"></div>
+                  <div class="id-ring"></div>
+                  <div class="id-ring"></div>
+                  <div class="id-dot"></div>
+                  <div class="id-dot"></div>
+                  <div class="id-dot"></div>
+                  <div class="id-dot"></div>
+                  <div class="id-cross-h"></div>
+                  <div class="id-cross-v"></div>
+                </div>
+                <div class="id-swatches">
+                  <div class="id-swatch"></div>
+                  <div class="id-swatch"></div>
+                  <div class="id-swatch"></div>
+                  <div class="id-swatch"></div>
+                </div>
+                <div class="id-typescale">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Service 2: Content ── -->
+      <div class="svc-block">
+        <div class="svc-block-inner">
+
+          <div class="svc-block-content reveal">
+            <span class="svc-ghost-num">02</span>
+            <div class="svc-index">
+              <span class="svc-index-num">02 / 05</span>
+              <span class="svc-index-line"></span>
+            </div>
+            <h2 class="svc-block-title" data-i18n-html="svc.s2_title">
+              نكتب ونصمم محتوى<br/>
+              <em>يخلي الناس توقف… وتكمل.</em>
+            </h2>
+            <p class="svc-block-text" data-i18n="svc.s2_text">
+              المحتوى مو مجرد كلام — هو طريقتك في التفكير أمام جمهورك. نكتب، ننتج، وننسّق رسائل تُحسّ قبل ما تُقرأ.
+            </p>
+            <div class="svc-tags">
+              <span class="svc-tag" data-i18n="svc.s2_tag1">كتابة إبداعية</span>
+              <span class="svc-tag" data-i18n="svc.s2_tag2">سوشيال ميديا</span>
+              <span class="svc-tag" data-i18n="svc.s2_tag3">تصميم جرافيك</span>
+              <span class="svc-tag" data-i18n="svc.s2_tag4">محتوى فيديو</span>
+            </div>
+          </div>
+
+          <div class="svc-block-visual reveal reveal-delay-1">
+            <div class="svc-visual-panel">
+              <div class="svc-art svc-art-content">
+                <div class="ct-line-group">
+                  <div class="ct-ln"></div>
+                  <div class="ct-ln"></div>
+                  <div class="ct-ln"></div>
+                  <div class="ct-ln"></div>
+                </div>
+                <div class="ct-divider"></div>
+                <div class="ct-line-group">
+                  <div class="ct-ln ct-ln-b"></div>
+                  <div class="ct-ln ct-ln-b"></div>
+                  <div class="ct-ln ct-ln-b"></div>
+                  <div class="ct-ln ct-ln-b"></div>
+                </div>
+                <div class="ct-divider"></div>
+                <div class="ct-line-group">
+                  <div class="ct-ln ct-ln-c"></div>
+                  <div class="ct-ln ct-ln-c"></div>
+                  <div class="ct-ln ct-ln-c"></div>
+                </div>
+                <div class="ct-icon-row">
+                  <div class="ct-thumb"></div>
+                  <div class="ct-thumb"></div>
+                  <div class="ct-thumb"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Service 3: Digital / UI/UX ── -->
+      <div class="svc-block">
+        <div class="svc-block-inner">
+
+          <div class="svc-block-content reveal">
+            <span class="svc-ghost-num">03</span>
+            <div class="svc-index">
+              <span class="svc-index-num">03 / 05</span>
+              <span class="svc-index-line"></span>
+            </div>
+            <h2 class="svc-block-title" data-i18n-html="svc.s3_title">
+              تجربة رقمية ناعمة،<br/>
+              <em>واضحة، ومقصودة.</em>
+            </h2>
+            <p class="svc-block-text" data-i18n="svc.s3_text">
+              مواقع وتطبيقات تُصمم بعقلية المستخدم أولاً. نجمع بين الجمال والوظيفة لنخلق تجارب رقمية تُعبّر عن علامتك.
+            </p>
+            <div class="svc-tags">
+              <span class="svc-tag" data-i18n="svc.s3_tag1">تصميم مواقع</span>
+              <span class="svc-tag" data-i18n="svc.s3_tag2">UI/UX</span>
+              <span class="svc-tag" data-i18n="svc.s3_tag3">تطوير</span>
+              <span class="svc-tag" data-i18n="svc.s3_tag4">تجربة مستخدم</span>
+            </div>
+          </div>
+
+          <div class="svc-block-visual reveal reveal-delay-1">
+            <div class="svc-visual-panel">
+              <div class="svc-art svc-art-digital">
+                <div class="dg-browser">
+                  <div class="dg-bar">
+                    <div class="dg-dot"></div>
+                    <div class="dg-dot"></div>
+                    <div class="dg-dot"></div>
+                    <div class="dg-url"></div>
+                  </div>
+                  <div class="dg-content">
+                    <div class="dg-sidebar">
+                      <div class="dg-side-item active"></div>
+                      <div class="dg-side-item"></div>
+                      <div class="dg-side-item"></div>
+                      <div class="dg-side-item"></div>
+                      <div class="dg-side-item"></div>
+                    </div>
+                    <div class="dg-main">
+                      <div class="dg-hero-mock"></div>
+                      <div class="dg-cards">
+                        <div class="dg-card-mock"></div>
+                        <div class="dg-card-mock"></div>
+                        <div class="dg-card-mock"></div>
+                        <div class="dg-card-mock"></div>
+                      </div>
+                    </div>
+                    <div class="dg-cursor"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Service 4: Production / Video ── -->
+      <div class="svc-block">
+        <div class="svc-block-inner">
+
+          <div class="svc-block-content reveal">
+            <span class="svc-ghost-num">04</span>
+            <div class="svc-index">
+              <span class="svc-index-num">04 / 05</span>
+              <span class="svc-index-line"></span>
+            </div>
+            <h2 class="svc-block-title" data-i18n-html="svc.s4_title">
+              من الفكرة إلى التنفيذ —<br/>
+              <em>كل لقطة محسوبة.</em>
+            </h2>
+            <p class="svc-block-text" data-i18n="svc.s4_text">
+              فيديوهات، فوتوغرافيا، موشن جرافيك — كل شي بمعايير عالمية. لأن العين تحكم قبل العقل، وكل لقطة قرار.
+            </p>
+            <div class="svc-tags">
+              <span class="svc-tag" data-i18n="svc.s4_tag1">إنتاج فيديو</span>
+              <span class="svc-tag" data-i18n="svc.s4_tag2">تصوير</span>
+              <span class="svc-tag" data-i18n="svc.s4_tag3">موشن جرافيك</span>
+              <span class="svc-tag" data-i18n="svc.s4_tag4">مونتاج</span>
+            </div>
+          </div>
+
+          <div class="svc-block-visual reveal reveal-delay-1">
+            <div class="svc-visual-panel">
+              <div class="svc-art svc-art-production">
+                <div class="prd-viewfinder">
+                  <div class="prd-corner tl"></div>
+                  <div class="prd-corner tr"></div>
+                  <div class="prd-corner bl"></div>
+                  <div class="prd-corner br"></div>
+                  <div class="prd-play">▶</div>
+                  <div class="prd-rec"><div class="prd-rec-dot"></div>REC</div>
+                  <div class="prd-timecode">00:01:42:08</div>
+                </div>
+                <div class="prd-strip">
+                  <div class="prd-frame"></div>
+                  <div class="prd-frame lit"></div>
+                  <div class="prd-frame lit"></div>
+                  <div class="prd-frame"></div>
+                  <div class="prd-frame lit"></div>
+                  <div class="prd-frame"></div>
+                  <div class="prd-frame"></div>
+                  <div class="prd-frame lit"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Service 5: Strategy ── -->
+      <div class="svc-block">
+        <div class="svc-block-inner">
+
+          <div class="svc-block-content reveal">
+            <span class="svc-ghost-num">05</span>
+            <div class="svc-index">
+              <span class="svc-index-num">05 / 05</span>
+              <span class="svc-index-line"></span>
+            </div>
+            <h2 class="svc-block-title" data-i18n-html="svc.s5_title">
+              نرسم الطريق<br/>
+              <em>قبل ما نتحرك.</em>
+            </h2>
+            <p class="svc-block-text" data-i18n="svc.s5_text">
+              قبل ما نرسم خطاً، نفهم أين أنت وأين تريد أن تكون. استراتيجية العلامة التجارية ليست وثيقة — هي قرارات تُبنى على بيانات وفهم عميق للسوق والجمهور.
+            </p>
+            <div class="svc-tags">
+              <span class="svc-tag" data-i18n="svc.s5_tag1">استراتيجية علامة</span>
+              <span class="svc-tag" data-i18n="svc.s5_tag2">تحليل سوق</span>
+              <span class="svc-tag" data-i18n="svc.s5_tag3">تحديد جمهور</span>
+              <span class="svc-tag" data-i18n="svc.s5_tag4">خارطة طريق</span>
+            </div>
+          </div>
+
+          <div class="svc-block-visual reveal reveal-delay-1">
+            <div class="svc-visual-panel">
+              <div class="svc-art svc-art-strategy">
+                <div class="str-radar">
+                  <div class="str-ring"></div>
+                  <div class="str-ring"></div>
+                  <div class="str-ring"></div>
+                  <div class="str-ring"></div>
+                  <div class="str-axis"></div>
+                  <div class="str-sweep"></div>
+                  <div class="str-blip"></div>
+                  <div class="str-blip"></div>
+                  <div class="str-blip"></div>
+                </div>
+                <div class="str-readout">
+                  <div class="str-read-line" data-i18n="svc.radar1">تحليل السوق</div>
+                  <div class="str-read-line" data-i18n="svc.radar2">تحديد الجمهور</div>
+                  <div class="str-read-line" data-i18n="svc.radar3">خارطة الطريق</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section final-cta">
+    <div class="container">
+      <div class="final-cta-line"></div>
+      <h2 class="final-cta-title reveal" data-i18n-html="svc.cta_title">
+        عندك مشروع؟<br/>
+        <span class="gradient-text">نبدأ الحوار.</span>
+      </h2>
+      <p class="final-cta-sub reveal reveal-delay-1" data-i18n="svc.cta_sub">تواصل ويانا وخبرنا عن مشروعك</p>
+      <div class="reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="svc.cta_btn">تواصل ويانا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+          </a>
+          <p data-i18n="footer.tagline">وكالة إبداعية رقمية متخصصة في بناء التجارب الرقمية المتميزة.</p>
+          <p class="footer-address">
+            <span data-i18n="footer.address">بغداد — القادسية — مجاور مستشفى اليرموك</span><br/>
+            <a href="mailto:info@thefekra.com" class="footer-contact-link">info@thefekra.com</a><br/>
+            <a href="tel:+9647837006070" class="footer-contact-link">+964-783-700-6070</a>
+          </p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav_h">التنقل</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="services.html" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">الأعمال</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">تواصل</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.svc_h">الخدمات</h4>
+          <ul>
+            <li><a href="services.html" data-i18n="footer.svc_1">هوية بصرية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_2">محتوى إبداعي</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_3">تجربة رقمية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_4">إنتاج فيديو</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_5">استراتيجية علامة</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">© 2025 فكرة. جميع الحقوق محفوظة.</p>
+        <p>Baghdad — Iraq</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

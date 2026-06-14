@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.home">فكرة — وكالة إبداعية رقمية | بغداد</title>
+  <meta name="description" content="فكرة وكالة إبداعية رقمية في بغداد — نصمم تجارب تبين من أول نظرة" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="translations.js"></script>
+  <link rel="icon" type="image/png" href="img/PNG-GREEN-(2).png">
+  <link rel="shortcut icon" href="img/PNG-GREEN-(2).png">
+  <link rel="apple-touch-icon" href="img/PNG-GREEN-(2).png">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo-wrap">
+        <img src="img/PNG-GREEN-(2).png" alt="فكرة" />
+      </div>
+      <span class="loader-text">FEKRA</span>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <!-- NOISE -->
+  <div class="noise"></div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav.services">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">الأعمال</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">تواصل</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lt-ar lt-active">AR</span>
+          <span class="lt-sep">|</span>
+          <span class="lt-en">EN</span>
+        </button>
+        
+        <button class="hamburger" id="hamburger" aria-label="القائمة" data-i18n-aria="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-glow glow-1"></div>
+      <div class="hero-glow glow-2"></div>
+      <div class="hero-glow glow-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span data-i18n="home.badge">وكالة إبداعية رقمية — بغداد</span>
+      </div>
+
+      <h1 class="hero-title reveal reveal-delay-1" data-i18n-html="home.hero_title">
+        فكرة...<br/>
+        <span class="hero-title-sub">مو للجميع</span>
+      </h1>
+
+      <p class="hero-sub-line reveal reveal-delay-2" data-i18n="home.hero_sub">
+        إلك إذا تعرف شتريد
+      </p>
+
+      <p class="hero-desc reveal reveal-delay-3" data-i18n-html="home.hero_desc">
+        نصمم تجارب تبين من أول نظرة.<br/>
+        نشتغل على التفاصيل اللي غيرك يتجاهلها…<br/>
+        لأن الفرق الحقيقي هناك.
+      </p>
+
+      <div class="hero-cta reveal reveal-delay-4">
+        <a href="contact.html" class="btn btn-primary btn-lg">
+          <span data-i18n="home.hero_cta">ابدأ مشروعك</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </a>
+        <a href="portfolio.html" class="btn btn-ghost btn-lg" data-i18n="home.hero_ghost">شوف شغلنا</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span data-i18n="home.scroll">اسكرول</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+
+      <!-- Group 1 (source of truth) -->
+      <div class="marquee-group">
+        <span data-i18n="marquee.0">هوية بصرية</span><span class="sep">✦</span>
+        <span data-i18n="marquee.1">تصميم مواقع</span><span class="sep">✦</span>
+        <span data-i18n="marquee.2">محتوى إبداعي</span><span class="sep">✦</span>
+        <span data-i18n="marquee.3">استراتيجية علامة</span><span class="sep">✦</span>
+        <span data-i18n="marquee.4">إنتاج فيديو</span><span class="sep">✦</span>
+        <span data-i18n="marquee.5">UI/UX</span><span class="sep">✦</span>
+        <span data-i18n="marquee.6">موشن جرافيك</span><span class="sep">✦</span>
+      </div>
+
+      <!-- Groups 2-4: visual duplicates (hidden from screen readers) -->
+      <div class="marquee-group" aria-hidden="true">
+        <span data-i18n="marquee.0">هوية بصرية</span><span class="sep">✦</span>
+        <span data-i18n="marquee.1">تصميم مواقع</span><span class="sep">✦</span>
+        <span data-i18n="marquee.2">محتوى إبداعي</span><span class="sep">✦</span>
+        <span data-i18n="marquee.3">استراتيجية علامة</span><span class="sep">✦</span>
+        <span data-i18n="marquee.4">إنتاج فيديو</span><span class="sep">✦</span>
+        <span data-i18n="marquee.5">UI/UX</span><span class="sep">✦</span>
+        <span data-i18n="marquee.6">موشن جرافيك</span><span class="sep">✦</span>
+      </div>
+
+      <div class="marquee-group" aria-hidden="true">
+        <span data-i18n="marquee.0">هوية بصرية</span><span class="sep">✦</span>
+        <span data-i18n="marquee.1">تصميم مواقع</span><span class="sep">✦</span>
+        <span data-i18n="marquee.2">محتوى إبداعي</span><span class="sep">✦</span>
+        <span data-i18n="marquee.3">استراتيجية علامة</span><span class="sep">✦</span>
+        <span data-i18n="marquee.4">إنتاج فيديو</span><span class="sep">✦</span>
+        <span data-i18n="marquee.5">UI/UX</span><span class="sep">✦</span>
+        <span data-i18n="marquee.6">موشن جرافيك</span><span class="sep">✦</span>
+      </div>
+
+      <div class="marquee-group" aria-hidden="true">
+        <span data-i18n="marquee.0">هوية بصرية</span><span class="sep">✦</span>
+        <span data-i18n="marquee.1">تصميم مواقع</span><span class="sep">✦</span>
+        <span data-i18n="marquee.2">محتوى إبداعي</span><span class="sep">✦</span>
+        <span data-i18n="marquee.3">استراتيجية علامة</span><span class="sep">✦</span>
+        <span data-i18n="marquee.4">إنتاج فيديو</span><span class="sep">✦</span>
+        <span data-i18n="marquee.5">UI/UX</span><span class="sep">✦</span>
+        <span data-i18n="marquee.6">موشن جرافيك</span><span class="sep">✦</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ========== ABOUT PREVIEW ========== -->
+  <section class="section about-preview">
+    <!-- Cinematic background layer: character image + overlays -->
+    <div class="about-preview-bg" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="about-preview-content reveal">
+        <span class="section-tag" data-i18n="home.ap_tag">من نحن</span>
+        <h2 class="about-preview-title" data-i18n="home.ap_title">مو وكالة تقليدية.</h2>
+        <p class="about-preview-text" data-i18n="home.ap_text">إحنا فريق يشتغل بعقلية مختلفة — نختار مشاريعنا بعناية، ونبني كل شي كأنه إلنا.</p>
+        <a href="about.html" class="btn btn-outline" data-i18n="home.ap_btn">اقرأ المزيد</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES PREVIEW ========== -->
+  <section class="section services-preview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="home.sp_tag">ما نقدمه</span>
+        <h2 class="section-title" data-i18n="home.sp_title">خدماتنا</h2>
+        <p class="section-desc" data-i18n="home.sp_desc">كل خدمة مصممة حتى تخليك واضح… ومختلف.</p>
+      </div>
+
+      <div class="services-preview-grid">
+
+        <!-- 01 الهوية -->
+        <div class="svc-card interactive-card reveal">
+          <div class="card-hover-glow"></div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <div class="svc-title" data-i18n="home.sp_s1_title">الهوية</div>
+          <div class="svc-subtitle" data-i18n="home.sp_s1_sub">هوية تنفهم من أول نظرة</div>
+        </div>
+
+        <!-- 02 المحتوى -->
+        <div class="svc-card interactive-card reveal reveal-delay-1">
+          <div class="card-hover-glow"></div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/>
+              <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          <div class="svc-title" data-i18n="home.sp_s2_title">المحتوى</div>
+          <div class="svc-subtitle" data-i18n="home.sp_s2_sub">محتوى ينحس قبل لا ينقري</div>
+        </div>
+
+        <!-- 03 التجربة الرقمية -->
+        <div class="svc-card interactive-card reveal reveal-delay-2">
+          <div class="card-hover-glow"></div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+          </div>
+          <div class="svc-title" data-i18n="home.sp_s3_title">التجربة الرقمية</div>
+          <div class="svc-subtitle" data-i18n="home.sp_s3_sub">تجربة رقمية ما تنسى</div>
+        </div>
+
+        <!-- 04 الإنتاج -->
+        <div class="svc-card interactive-card reveal reveal-delay-3">
+          <div class="card-hover-glow"></div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="23 7 16 12 23 17 23 7"/>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+            </svg>
+          </div>
+          <div class="svc-title" data-i18n="home.sp_s4_title">الإنتاج</div>
+          <div class="svc-subtitle" data-i18n="home.sp_s4_sub">إنتاج بمستوى عالمي</div>
+        </div>
+
+        <!-- 05 الاستراتيجية -->
+        <div class="svc-card interactive-card reveal reveal-delay-4">
+          <div class="card-hover-glow"></div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="12" r="6"/>
+              <circle cx="12" cy="12" r="2"/>
+            </svg>
+          </div>
+          <div class="svc-title" data-i18n="home.sp_s5_title">الاستراتيجية</div>
+          <div class="svc-subtitle" data-i18n="home.sp_s5_sub">استراتيجية تبني الفرق</div>
+        </div>
+
+      </div>
+
+      <div class="reveal services-preview-action">
+        <a href="services.html" class="btn btn-outline btn-lg">
+          <span data-i18n="home.sp_btn">شوف الخدمات</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY US ========== -->
+  <section class="section why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="home.why_tag">السبب</span>
+        <h2 class="section-title" data-i18n="home.why_title">لماذا نحن</h2>
+        <p class="section-desc" data-i18n-html="home.why_desc">
+          مو لأننا الأفضل…<br/>
+          بس لأننا ما نشتغل مثل الباقي.
+        </p>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-card interactive-card reveal" data-delay="0">
+          <div class="card-hover-glow"></div>
+          <span class="why-card-num">01</span>
+          <div class="why-card-title" data-i18n="home.why1_title">نشتغل على الإحساس قبل الشكل</div>
+          <p class="why-card-text" data-i18n="home.why1_text">لأن أقوى التصاميم هي اللي تحسها قبل ما تشوفها</p>
+        </div>
+        <div class="why-card interactive-card reveal" data-delay="1">
+          <div class="card-hover-glow"></div>
+          <span class="why-card-num">02</span>
+          <div class="why-card-title" data-i18n="home.why2_title">نركز على القيمة، مو الضجيج</div>
+          <p class="why-card-text" data-i18n="home.why2_text">كل قرار نتخذه مبني على هدف حقيقي، مو على الموضة</p>
+        </div>
+        <div class="why-card interactive-card reveal" data-delay="2">
+          <div class="card-hover-glow"></div>
+          <span class="why-card-num">03</span>
+          <div class="why-card-title" data-i18n="home.why3_title">كل قرار محسوب</div>
+          <p class="why-card-text" data-i18n="home.why3_text">ما فيه شي بالصدفة — من اللون للكلمة للخط</p>
+        </div>
+        <div class="why-card interactive-card reveal" data-delay="3">
+          <div class="card-hover-glow"></div>
+          <span class="why-card-num">04</span>
+          <div class="why-card-title" data-i18n="home.why4_title">ما نسلم شغل "عادي"</div>
+          <p class="why-card-text" data-i18n="home.why4_text">إذا ما حسيت الفارق، نرجع نشتغل عليه من جديد</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO PREVIEW ========== -->
+  <section class="section portfolio-preview">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="home.pf_tag">المحفظة</span>
+        <h2 class="section-title" data-i18n="home.pf_title">الأعمال المختارة</h2>
+        <p class="section-desc" data-i18n-html="home.pf_desc">
+          شغلنا يتكلم بدلنا.<br/>
+          وإذا فهمته… أنت جمهورنا.
+        </p>
+      </div>
+
+      <div class="home-folder-grid">
+
+        <!-- 1 — منصة عقاري -->
+        <article class="folder-card reveal reveal-delay-1" aria-label="منصة عقاري">
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/1.png" alt="منصة عقاري" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="home.pf_cat">المشروع</span>
+                  <h3 class="folder-title" data-i18n="home.pf_p1">منصة عقاري</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 — مركز الرحمن -->
+        <article class="folder-card reveal reveal-delay-2" aria-label="مركز الرحمن للتدريب والتطوير المهني">
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/alrahman.png" alt="مركز الرحمن للتدريب والتطوير المهني" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="home.pf_cat">المشروع</span>
+                  <h3 class="folder-title" data-i18n="home.pf_p2">مركز الرحمن للتدريب والتطوير المهني</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 — مجموعة الوطنية القابضة -->
+        <article class="folder-card reveal reveal-delay-3" aria-label="مجموعة الوطنية القابضة">
+          <div class="folder-shape">
+            <div class="folder-back" aria-hidden="true"></div>
+            <div class="folder-front-group">
+              <div class="folder-tab" aria-hidden="true">
+                <span class="folder-tab-dot"></span>
+                <span class="folder-tab-text"></span>
+              </div>
+              <div class="folder-body">
+                <div class="folder-preview">
+                  <div class="folder-preview-img">
+                    <img src="img/3.png" alt="مجموعة الوطنية القابضة" loading="lazy" />
+                  </div>
+                  <div class="folder-preview-vignette" aria-hidden="true"></div>
+                </div>
+                <div class="folder-info">
+                  <span class="folder-cat" data-i18n="home.pf_cat">المشروع</span>
+                  <h3 class="folder-title" data-i18n="home.pf_p3">مجموعة الوطنية القابضة</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="reveal text-center">
+        <a href="portfolio.html" class="btn btn-outline btn-lg" data-i18n="home.pf_btn">استكشف الأعمال</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FINAL CTA ========== -->
+  <section class="section final-cta">
+    <div class="container">
+      <div class="final-cta-line"></div>
+      <h2 class="final-cta-title reveal" data-i18n-html="home.cta_title">
+        إذا مشروعك مهم بالنسبة إلك،<br/>
+        <span class="gradient-text">إحنا نريد نسمع عنه.</span>
+      </h2>
+      <p class="final-cta-sub reveal reveal-delay-1" data-i18n="home.cta_sub">
+        نشتغل مع أناس يعرفون شيريدون — وأنت؟
+      </p>
+      <div class="reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="home.cta_btn">تواصل ويانا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+          </a>
+          <p data-i18n="footer.tagline">وكالة إبداعية رقمية متخصصة في بناء التجارب الرقمية المتميزة.</p>
+          <p class="footer-address">
+            <span data-i18n="footer.address">بغداد — القادسية — مجاور مستشفى اليرموك</span><br/>
+            <a href="mailto:info@thefekra.com" class="footer-contact-link">info@thefekra.com</a><br/>
+            <a href="tel:+9647837006070" class="footer-contact-link">+964-783-700-6070</a>
+          </p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav_h">التنقل</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="services.html" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">الأعمال</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">تواصل</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.svc_h">الخدمات</h4>
+          <ul>
+            <li><a href="services.html" data-i18n="footer.svc_1">هوية بصرية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_2">محتوى إبداعي</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_3">تجربة رقمية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_4">إنتاج فيديو</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_5">استراتيجية علامة</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">© 2025 فكرة. جميع الحقوق محفوظة.</p>
+        <p>Baghdad — Iraq</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="canvas.js"></script>
+</body>
+</html>

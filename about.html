@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="title.about">من نحن — فكرة</title>
+  <meta name="description" content="تعرف على فريق فكرة — وكالة إبداعية رقمية في بغداد" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script src="translations.js"></script>
+  <link rel="icon" type="image/png" href="img/PNG-GREEN-(2).png">
+  <link rel="shortcut icon" href="img/PNG-GREEN-(2).png">
+  <link rel="apple-touch-icon" href="img/PNG-GREEN-(2).png">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo-wrap">
+        <img src="img/PNG-GREEN-(2).png" alt="فكرة" />
+      </div>
+      <span class="loader-text">FEKRA</span>
+      <div class="loader-bar"><div class="loader-progress" id="loaderProgress"></div></div>
+    </div>
+  </div>
+
+  <div class="noise"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="services.html" class="nav-link" data-i18n="nav.services">خدماتنا</a></li>
+        <li><a href="portfolio.html" class="nav-link" data-i18n="nav.portfolio">الأعمال</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">تواصل</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+          <span class="lt-ar lt-active">AR</span>
+          <span class="lt-sep">|</span>
+          <span class="lt-en">EN</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="القائمة" data-i18n-aria="nav.menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="about-hero">
+    <div class="hero-bg-wrap">
+      <div class="hero-glow glow-1"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="abt-hero-char" aria-hidden="true">
+      <img
+        src="img/car-about.png"
+        class="abt-hero-char-img"
+        alt=""
+        loading="eager"
+        draggable="false"
+      />
+    </div>
+
+    <div class="container hero-content-wrap">
+      <span class="page-hero-label reveal" data-i18n="about.label">من نحن</span>
+      <h1 class="page-hero-title reveal reveal-delay-1" data-i18n-html="about.hero_title">
+        نشتغل على المشاريع<br/>
+        <span class="gradient-text">اللي تستحق تنعمل صح.</span>
+      </h1>
+      <p class="page-hero-text reveal reveal-delay-2" data-i18n="about.hero_text">
+        نؤمن إن التفاصيل الصغيرة هي اللي تصنع الفرق الكبير.
+      </p>
+
+      <div class="about-philosophy-grid">
+        <div class="phil-card interactive-card reveal" data-delay="0">
+          <div class="card-hover-glow"></div>
+          <span class="phil-card-label" data-i18n="about.phil1_lbl">فلسفتنا</span>
+          <div class="phil-card-title" data-i18n="about.phil1_text">الفخامة مو سعر..... الفخامة إحساس</div>
+        </div>
+        <div class="phil-card interactive-card reveal" data-delay="1">
+          <div class="card-hover-glow"></div>
+          <span class="phil-card-label" data-i18n="about.phil2_lbl">رؤيتنا</span>
+          <div class="phil-card-title" data-i18n="about.phil2_text">نخلق تجارب تبقى… مو بس تنشاف</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VALUES ========== -->
+  <section class="section bg-surface-2">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag" data-i18n="about.val_tag">ما نؤمن فيه</span>
+        <h2 class="section-title" data-i18n="about.val_title">قيمنا</h2>
+      </div>
+
+      <div class="values-grid">
+        <div class="value-card interactive-card reveal" data-delay="0">
+          <div class="card-hover-glow"></div>
+          <div class="value-card-title" data-i18n="about.val1_title">الوضوح</div>
+          <p class="value-card-text" data-i18n="about.val1_text">نقول اللي نقصده ونعمل اللي نقوله. ما فيه تأويل ولا غموض.</p>
+        </div>
+        <div class="value-card interactive-card reveal" data-delay="1">
+          <div class="card-hover-glow"></div>
+          <div class="value-card-title" data-i18n="about.val2_title">الذوق</div>
+          <p class="value-card-text" data-i18n="about.val2_text">الجودة مو خيار — هي الحد الأدنى عندنا في كل قرار.</p>
+        </div>
+        <div class="value-card interactive-card reveal" data-delay="2">
+          <div class="card-hover-glow"></div>
+          <div class="value-card-title" data-i18n="about.val3_title">الالتزام</div>
+          <p class="value-card-text" data-i18n="about.val3_text">إذا قلنا نشتغل عليه — نشتغل عليه بالكامل. بلا نص.</p>
+        </div>
+        <div class="value-card interactive-card reveal" data-delay="3">
+          <div class="card-hover-glow"></div>
+          <div class="value-card-title" data-i18n="about.val4_title">الاختلاف</div>
+          <p class="value-card-text" data-i18n="about.val4_text">مو مختلفين عشان نختلف — بس لأن الصح يختلف دائماً.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== CTA ========== -->
+  <section class="section final-cta about-cta">
+    <div class="container">
+      <div class="final-cta-line"></div>
+      <h2 class="final-cta-title reveal" data-i18n-html="about.cta_title">
+        تعرف شتريد؟<br/>
+        <span class="gradient-text">إحنا جاهزين.</span>
+      </h2>
+      <p class="final-cta-sub reveal reveal-delay-1" data-i18n="about.cta_sub">نشتغل مع أناس يعرفون شيريدون</p>
+      <div class="reveal reveal-delay-2">
+        <a href="contact.html" class="btn btn-primary btn-lg" data-i18n="about.cta_btn">تواصل ويانا</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <img src="img/logo.png" alt="Fekra Logo" class="site-logo">
+          </a>
+          <p data-i18n="footer.tagline">وكالة إبداعية رقمية متخصصة في بناء التجارب الرقمية المتميزة.</p>
+          <p class="footer-address">
+            <span data-i18n="footer.address">بغداد — القادسية — مجاور مستشفى اليرموك</span><br/>
+            <a href="mailto:info@thefekra.com" class="footer-contact-link">info@thefekra.com</a><br/>
+            <a href="tel:+9647837006070" class="footer-contact-link">+964-783-700-6070</a>
+          </p>
+          <div class="footer-social">
+            <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav_h">التنقل</h4>
+          <ul>
+            <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+            <li><a href="services.html" data-i18n="nav.services">خدماتنا</a></li>
+            <li><a href="portfolio.html" data-i18n="nav.portfolio">الأعمال</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">تواصل</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.svc_h">الخدمات</h4>
+          <ul>
+            <li><a href="services.html" data-i18n="footer.svc_1">هوية بصرية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_2">محتوى إبداعي</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_3">تجربة رقمية</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_4">إنتاج فيديو</a></li>
+            <li><a href="services.html" data-i18n="footer.svc_5">استراتيجية علامة</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copy">© 2025 فكرة. جميع الحقوق محفوظة.</p>
+        <p>Baghdad — Iraq</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
